@@ -1,7 +1,4 @@
 # Attack Simulation Commands Reference
-
-All commands used in this lab for attack simulations. Run only in an isolated lab environment — never against systems you do not own or have explicit written authorization to test.
-
 ---
 
 ## Environment
