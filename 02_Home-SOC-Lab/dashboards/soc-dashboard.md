@@ -125,8 +125,8 @@ index=windows (EventCode=4625 OR EventCode=4720 OR EventCode=1102 OR EventCode=4
 
 ## Creating the Dashboard
 
-1. Go to Splunk UI → **Dashboards** → **Create New Dashboard**
-2. Name it: `SOC Lab - Threat Detection`
-3. Add each panel by clicking **Add Panel** → **New from Search**
-4. Paste each SPL query above
+1. Went to Splunk UI → **Dashboards** → **Create New Dashboard**
+2. Named it: `SOC Lab - Threat Detection`
+3. Added each panel by clicking **Add Panel** → **New from Search**
+4. Pasted each SPL query above
 5. Set time range to **Last 24 hours** for real-time monitoring
