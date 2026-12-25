@@ -4,6 +4,11 @@
 
 > Built in a self-hosted, network-segmented home lab. Simulated brute-force, password-spray, and backdoor-account attacks from Kali Linux against a domain-joined Windows host, detected them with hand-written KQL, and wired Sentinel analytics rules into a Logic App SOAR playbook that enriches the incident, auto-blocks the attacker IP, and disables compromised accounts behind an email approval.
 
+## 🎥 Demo Video
+
+[![Watch the demo](https://img.youtube.com/vi/XXRoq3EauyA/maxresdefault.jpg)](https://youtu.be/XXRoq3EauyA)
+
+▶️ **[Watch the full walkthrough on YouTube](https://youtu.be/XXRoq3EauyA)**
 ---
 
 ## Table of contents
