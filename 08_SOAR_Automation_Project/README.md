@@ -6,7 +6,7 @@
 > 
 ## Demo Video
 
-[![Watch the demo](https://img.youtube.com/vi/XXRoq3EauyA/maxresdefault.jpg)](https://youtu.be/XXRoq3EauyA)
+[[Watch the demo](https://img.youtube.com/vi/XXRoq3EauyA/maxresdefault.jpg)](https://youtu.be/XXRoq3EauyA)
 
  **[Watch the full walkthrough on YouTube](https://youtu.be/XXRoq3EauyA)**
 
