@@ -1,0 +1,8 @@
+---------- FINAL REPORT ----------
+IP: 8.8.8.8, country: United States, city: Ashburn, isp: Google LLC | Score: 0 | CLEAN
+IP: 1.1.1.1, country: Australia, city: South Brisbane, isp: Cloudflare, Inc | Score: 0 | CLEAN
+IP: 185.220.101.1, country: Germany, city: Brandenburg an der Havel, isp: Stiftung Erneuerbare Freiheit | Score: 100 | MALICIOUS
+IP: 45.155.205.233, country: Russia, city: St Petersburg, isp: "Cloud Technologies" LLC trading as Cloud.ru | Score: 0 | CLEAN
+IP: 208.67.222.222, country: United States, city: San Jose, isp: Cisco OpenDNS, LLC | Score: 0 | CLEAN
+
+1 of 5 IOCs flagged malicious.

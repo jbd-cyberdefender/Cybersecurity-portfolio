@@ -1,0 +1,42 @@
+[
+    {
+        "ip": "8.8.8.8",
+        "country": "United States",
+        "city": "Ashburn",
+        "isp": "Google LLC",
+        "score": 0,
+        "malicious": false
+    },
+    {
+        "ip": "1.1.1.1",
+        "country": "Australia",
+        "city": "South Brisbane",
+        "isp": "Cloudflare, Inc",
+        "score": 0,
+        "malicious": false
+    },
+    {
+        "ip": "185.220.101.1",
+        "country": "Germany",
+        "city": "Brandenburg an der Havel",
+        "isp": "Stiftung Erneuerbare Freiheit",
+        "score": 100,
+        "malicious": true
+    },
+    {
+        "ip": "45.155.205.233",
+        "country": "Russia",
+        "city": "St Petersburg",
+        "isp": "\"Cloud Technologies\" LLC trading as Cloud.ru",
+        "score": 0,
+        "malicious": false
+    },
+    {
+        "ip": "208.67.222.222",
+        "country": "United States",
+        "city": "San Jose",
+        "isp": "Cisco OpenDNS, LLC",
+        "score": 0,
+        "malicious": false
+    }
+]
