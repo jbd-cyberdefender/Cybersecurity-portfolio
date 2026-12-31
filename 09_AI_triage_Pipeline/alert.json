@@ -1,0 +1,9 @@
+{
+    "alert_id": "A-1024",
+    "timestamp": "2026-12-30T14:05:00Z",
+    "source_ip": "185.220.101.1",
+    "destination_host": "web-server-01",
+    "event_type": "Brute Force",
+    "description": "47 failed SSH login attempts in 3 minutes",
+    "failed_attempts": 47
+}
